@@ -1,4 +1,8 @@
-. INSERTAR DATOS DE EJEMPLO
+-- Ejecutar después de staging_create_tables.sql
+USE jardineria;
+
+-- ===================================================
+-- 3. INSERTAR DATOS DE EJEMPLO
 -- ===================================================
 
 -- Oficinas

@@ -1,4 +1,7 @@
-VALIDACIONES
+USE jardineria;
+
+-- ===================================================
+-- VALIDACIONES
 -- ===================================================
 SELECT COUNT(*) AS total_oficinas FROM oficina;
 SELECT COUNT(*) AS total_empleados FROM empleado;
